@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:7F5AF0,100:2CB67D&section=header&text=Aman%20Jha&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=Computer%20Engineering%20%7C%20Georgia%20Tech&descSize=20&descAlignY=62&animation=fadeIn" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=27221F&center=true&vCenter=true&width=600&lines=iOS+%26+Swift+Developer;Game+Development;Accessible+Tech;Backend+%26+Data+Science" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=0E4C92&center=true&vCenter=true&width=600&lines=iOS+%26+Swift+Developer;Game+Development;Accessible+Tech;Backend+%26+Data+Science" alt="Typing SVG" />
 </p>
 
 <p align="center">
